@@ -25,17 +25,14 @@ members:
             photo_url: /img/members/yingyuan.jpg
             web_url: https://yingyuan0414.github.io/
           - name: Amber Li
-            photo_url: https://www.ri.cmu.edu/app/uploads/2024/08/amberli2_0319-300x450.jpg
+            photo_url: https://data.ri.cmu.edu/storage/people/2024/08/amberli2_0319.jpg
             web_url: https://amburger66.github.io/
           - name: Sriram Krishna<br>(co-advised with Shubham Tulsiani)
-            photo_url: https://www.ri.cmu.edu/app/uploads/2024/08/sskrishn_0162-300x450.jpg
+            photo_url: https://data.ri.cmu.edu/storage/people/2026/08/sskrishn.jpeg
             web_url: https://sriramsk1999.github.io/
       - name: Masters Students
         full: true
         list:
-          - name: Pratik Bhowal (MSR)
-            photo_url: /img/members/pratik.jpg
-            web_url: https://www.linkedin.com/in/pratik-bhowal-1066aa198/ 
           - name: Vera Xiao (MSR)
             photo_url: /img/members/vxiao.jpg
             web_url: https://xiaochy.github.io/
@@ -83,7 +80,7 @@ members:
         full: true
         list:
           - name: Theyanesh Eswaramoorthy Rajahkrishnan
-            photo_url: https://www.ri.cmu.edu/app/uploads/2026/05/Theyanesh-300x450.jpg
+            photo_url: https://data.ri.cmu.edu/storage/people/2026/05/Theyanesh.jpg
             web_url: https://www.linkedin.com/in/theyanesh-e-r/
           - name: Bu He
             photo_url: /img/members/buhe.jpg
@@ -121,6 +118,9 @@ members:
       - name: Master's students (Research Master's)
         full: False
         list:
+          - name: Pratik Bhowal (MSR)
+            photo_url: /img/members/pratik.jpg
+            web_url: https://www.linkedin.com/in/pratik-bhowal-1066aa198/
           - name: Yishu Li (MSR) -> UC Berkeley PhD
             photo_url: /img/members/yishu.jpg
             web_url: https://liy1shu.github.io/
@@ -130,17 +130,17 @@ members:
           - name: Divyam Goel (MSR) -> CMU PhD
             photo_url: /img/members/divyam.jpg
             web_url: https://dv-fenix.github.io/
-          - name: Mino Nakura (MSR)
+          - name: Mino Nakura (MSR) -> Index Robotics
             photo_url: /img/members/mino.jpg
             web_url: https://www.ri.cmu.edu/ri-people/maxwell-mino-nakura-fan/
-          - name: Kyutae Sim (MSR)
+          - name: Kyutae Sim (MSR) -> True Anomaly
             photo_url: /img/members/kyutae.png
             web_url: https://ktsim01.github.io/
           - name: Sriram Krishna (MSR) -> CMU PhD
             web_url: https://sriramsk1999.github.io/
           - name: Alexis Hao (MSR) -> CMU PhD
             web_url: https://hyhalexis.github.io/
-          - name: Lyuxing He (MSAI)
+          - name: Lyuxing He (MSAI) -> SafeWorld
             web_url: https://lyuxinghe.github.io/
           - name: Eric Cai (MSR) -> UW PhD
             web_url: https://ey-cai.github.io/
