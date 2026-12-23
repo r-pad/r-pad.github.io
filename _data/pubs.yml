@@ -87,7 +87,7 @@
 
 - abs: null
   authors: Kallol Saha, Yining Hong, Amber Li, Yejin Choi, Maxim Likhachev, David Held
-  award: <award>Oral Presentation</award>  (Selection rate 1%)
+  award: <award>Best Paper Finalist 🏆</award>
   bib: >
     @inproceedings{saha2026longhorizon,
       title={Long-Horizon Multi-Object Rearrangement via Distilled Tree Search over Continuous Actions},
@@ -97,6 +97,9 @@
     }
   img: '../pics/corl2026_disco.gif'
   links:
+    '[arXiv]': https://arxiv.org/abs/2610.25785
+    '[Code]': https://github.com/kallol-saha/DISCO
+    '[Talk]': https://www.youtube.com/live/uPXoJm-L3YY?si=Y7dVzZtFzNkdOOHT&t=12148
     '[OpenReview]': https://openreview.net/forum?id=hWuk4y2AeR
   short_id: saha2026longhorizon
   site: https://distilled-search.github.io/
